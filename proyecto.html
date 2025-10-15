@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>musicOn</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/album/">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/proyectocss.css">
+     <!-- Ícono que aparece en la pestaña del navegador -->
+    <link rel="icon" href="img/cd.png">
+</head>
+<body>
+
+
+    <header>
+        <div class="gradiente"> 
+             <!-- Contenedor con gradiente y logo principal (con su altura y ancho)-->
+            <img src="img/CD_icon_test.svg.png" height="170rem" width="170rem" class="imgcd" >
+           
+        </div >
+        <div>
+        <!-- Barra de navegación principal -->
+        <nav class="navbar navbar-expand-md navbar-dark bg-black opacity-100 barra">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#contenidoDelNav" aria-controls=" contenidoDelNav " aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+               
+                <a  class="navbar-brand musicOn" href="proyecto.html" >musicOn 
+                  <path d="M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"/>
+                </svg></a>
+                
+            <!-- enlaces menú navegación -->
+                    <ul class="navbar-nav barra">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="biblioteca.html" class="nav-link">biblioteca</a>
+                        </li>
+                        <li class="nav-item">
+                          <a href="perfil.html" class="nav-link ">perfil</a>
+                      </li>
+                       
+                      
+                    </ul>
+                    
+             <!-- redirige a login -->
+                <button type="button" class="btn btn-outline-secondary iniciarsesion"><a href="signup.html">LOG IN</a></button>
+               
+        </nav>
+    </div>
+    </header>
+
+    <main>
+    
+      <!-- texto inicio -->
+    <div class="textobanner">
+    <p class="text-left">para ti</p>
+    </div>
+
+<div class="contenedorbanner">
+
+  
+<!-- primera img -->
+  <div class="imgbanner">
+     <img src="img/daltonico.jpg" >
+     <div >
+     <p class="lanzamiento">NUEVO ÁLBUM DE CHOCLOCK!</p>
+     <p>escúchalo  <a href="https://open.spotify.com/intl-es/album/2GS4OCw6wd47mu7OFdzWFH?si=DB5x6ldqSB2CzTtMIXvtxw" target="_blank">aquí</a></p>
+     </div>
+  </div>
+
+
+
+  <!-- Apartado de amigos -->
+  <div class="amigos">
+  
+  <p class="actividad">actividad de tus amigos</p>
+
+    <ul>
+    <li><p>0nfiire ★★★★★ Me Muevo con Dios</p></li>
+   <li><p>jalow.644 ★★★✰✰ Finisterra</p></li>
+   <li><p>nxsusan ★★★★✰ Bodhiria</p></li>
+   <li><p>vggcxt ★★✰✰✰ Il ballo della vita</p></li>
+    <li><p>dislag ★★★★★ La Joia</p></li>
+     <li><p>jchivit ★★✰✰✰ Luces Fuera</p></li>
+     <li><p>mrtrf ★★★★★ Californication</p></li>
+    </ul>
+  </div>
+</div>
+
+<!-- carrusel cards -->
+    <div class="container mt-5">
+ 
+
+  <div id="carouselCards" class="carousel slide ">
+    <div class="carousel-inner ">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active ">
+        <div class="row">
+          <div class="col-md-4 ">
+            <div class="card h-100 ">
+              <img src="img/elsecreto.jpg" class="card-img-top" alt="Card 1">
+              <div class="card-body">
+                <h5 class="card-title"><a href="https://open.spotify.com/intl-es/album/4NJFWpVWPgPvrciytpxOvr?si=joOJPgXCQ4a1_cRxOr4E0Q" class="enlace">El Secreto</a></h5>
+                <p class="card-text">Juicy BAE</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 ">
+              <img src="img/mmcd.png" class="card-img-top" alt="Card 2">
+              <div class="card-body">
+                <h5 class="card-title"><a href="https://open.spotify.com/intl-es/album/7yvmtCjHcBe9DqIVl7AwQT?si=RDr-9lI3Q0ezn6-nWAqeWA" class="enlace">Me Muevo Con Dios</a></h5>
+                <p class="card-text">Cruz Cafuné</p>
+              </div>
+            </div>
+          </div>
+         <div class="col-md-4">
+            <div class="card h-100 ">
+              <img src="img/cmari.jpeg" class="card-img-top" alt="Card 2">
+               <div class="card-body">
+                <h5 class="card-title"><a href="https://open.spotify.com/intl-es/album/3qd6CT0MAlcuLUcoCLdIKO?si=VHRGgWbcQSyljtYYMGlKZg" class="enlace">Sempre Cor</a></h5>
+                <p class="card-text">C. Marí</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card h-100 ">
+              <img src="img/magua.jpeg" class="card-img-top" alt="Card 4">
+              <div class="card-body">
+                <h5 class="card-title"><a href="https://open.spotify.com/intl-es/album/7lkbRnVn6k0ElDKBnRs3KG?si=HmGd2wg8Rai8NnraOm6Ikg" class="enlace">Magua Con Miel</a></h5>
+                <p class="card-text">Choclock</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 ">
+              <img src="img/rosayrojo.png" class="card-img-top" alt="Card 5">
+              <div class="card-body">
+                <h5 class="card-title"><a href="https://open.spotify.com/intl-es/album/70aCyRjSykVtFpmKJdE0YB?si=etf0z7ctRMWKd0szUHjm0w" class="enlace">Rosa&Rojo</a></h5>
+                <p class="card-text">D.Valentino</p>
+              </div>
+            </div>
+          </div>
+           <div class="col-md-4">
+            <div class="card h-100 ">
+              <img src="img/cvc.png" class="card-img-top" alt="Card 2">
+              <div class="card-body">
+                <h5 class="card-title"><a href="https://open.spotify.com/intl-es/album/2wcZxhm2kTWDLq6Cx0nqQB?si=b7XP2gNgQeeVh4oyTo1ZOA" class="enlace">☉cáncer ↑capricornio ☾virgo</a></h5>
+                <p class="card-text">Cruz Cafuné</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Flechas negras -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCards" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselCards" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</div>
+
+
+    </main>
+
+    <aside>
+       
+<!-- valoración -->
+        <div class="valoracion">
+
+          <!-- texto valoración -->
+            <div>
+                <p>cuéntanos que te parece lo que estás escuchando</p>
+            </div>
+
+            <!-- estrellas -->
+            <div class="estrellas">
+                <img src="img/4estrellas.png">
+            </div>
+
+            <!-- nombre, caja de texto y botón -->
+            <div class="mb-3 formularioValoracion">
+            <label for="exampleFormControlInput1" class="form-label">nombre de la canción/álbum/ep</label>
+            <input type="nombre" class="form-control" id="nombre" >
+            </div>
+            <div class="mb-3 formularioValoracion">
+            <label for="exampleFormControlTextarea1" class="form-label">¿Qué te ha parecido?</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+             
+            </div>
+            <div class="publicar">
+            <button type="submit" class="btn btn-primary">Publicar</button>
+            </div>
+
+
+
+        </div>
+    </aside>
+
+
+    <footer>
+
+<!-- texto contacto-->
+               <div class="email">
+                <p>contacto <aside class="uribebe">uribebe@gmail.com</aside></p>
+      
+              </div>
+
+              <!-- logo redes con enlace -->
+            <div class="redes">
+            <a href="http://instagram.com/0nfiire" class="icono"><svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 50 50">
+            <path d="M 16 3 C 8.8324839 3 3 8.8324839 3 16 L 3 34 C 3 41.167516 8.8324839 47 16 47 L 34 47 C 41.167516 47 47 41.167516 47 34 L 47 16 C 47 8.8324839 41.167516 3 34 3 L 16 3 z M 16 5 L 34 5 C 40.086484 5 45 9.9135161 45 16 L 45 34 C 45 40.086484 40.086484 45 34 45 L 16 45 C 9.9135161 45 5 40.086484 5 34 L 5 16 C 5 9.9135161 9.9135161 5 16 5 z M 37 11 A 2 2 0 0 0 35 13 A 2 2 0 0 0 37 15 A 2 2 0 0 0 39 13 A 2 2 0 0 0 37 11 z M 25 14 C 18.936712 14 14 18.936712 14 25 C 14 31.063288 18.936712 36 25 36 C 31.063288 36 36 31.063288 36 25 C 36 18.936712 31.063288 14 25 14 z M 25 16 C 29.982407 16 34 20.017593 34 25 C 34 29.982407 29.982407 34 25 34 C 20.017593 34 16 29.982407 16 25 C 16 20.017593 20.017593 16 25 16 z"></path>
+            </svg>
+            </a>
+            
+        
+            
+             <a href="http://twitter.com/uribebe_" class="icono"><svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 50 50">
+            <path d="M 11 4 C 7.1456661 4 4 7.1456661 4 11 L 4 39 C 4 42.854334 7.1456661 46 11 46 L 39 46 C 42.854334 46 46 42.854334 46 39 L 46 11 C 46 7.1456661 42.854334 4 39 4 L 11 4 z M 11 6 L 39 6 C 41.773666 6 44 8.2263339 44 11 L 44 39 C 44 41.773666 41.773666 44 39 44 L 11 44 C 8.2263339 44 6 41.773666 6 39 L 6 11 C 6 8.2263339 8.2263339 6 11 6 z M 13.085938 13 L 22.308594 26.103516 L 13 37 L 15.5 37 L 23.4375 27.707031 L 29.976562 37 L 37.914062 37 L 27.789062 22.613281 L 36 13 L 33.5 13 L 26.660156 21.009766 L 21.023438 13 L 13.085938 13 z M 16.914062 15 L 19.978516 15 L 34.085938 35 L 31.021484 35 L 16.914062 15 z"></path>
+            </svg>
+            </a>
+            </div>
+            
+        
+    </footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
